@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=F75C7E&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;MERN+%2B+AI+Enthusiast;Building+things+that+solve+real+problems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=F75C7E&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+(MERN);AI%2FML+%2B+Computer+Vision;Building+things+that+solve+real+problems" alt="Typing SVG" />
   </a>
 </p>
 
@@ -16,8 +16,9 @@
 
 ## 🧑‍💻 About Me
 
-- 🎓 **B.Tech in Computer Science** at Ajay Kumar Garg Engineering College, Ghaziabad (2023 – 2027)
+- 🎓 **B.Tech in Computer Science** at Ajay Kumar Garg Engineering College, Ghaziabad (2023 – 2027) · CGPA **8.52**
 - 💻 Full-stack developer working across **React, Next.js, Node.js, and MongoDB**
+- 🤖 Building **AI/ML and computer-vision** systems with **PyTorch, YOLOv8, OpenCV and FastAPI**
 - 🧠 Interested in **caching, real-time systems, and applied AI**
 - 🖥️ Portfolio → **[naman-c25](https://portfolio-three-eosin-54.vercel.app/)**
 - 📫 Reach me at **namanchaudhary251020@gmail.com**
@@ -39,12 +40,12 @@
 
 ## 💼 Experience
 
-**Technical Intern** · Sirhaana &nbsp;·&nbsp; *Mar 2026 – Present*
+**Technical Intern** · Capsules AI – Sirhaana &nbsp;·&nbsp; *Mar 2026 – Aug 2026 · Remote*
 
 - Permission-based access control across 76+ API endpoints and 8 user roles
 - Redis cache-aside layer for AI prompt lookups, warmed on boot and re-synced on every write
 
-**Web Developer Intern** · The Spiritual Company &nbsp;·&nbsp; *Jan 2026 – Mar 2026*
+**Full Stack Developer Intern** · Bhava – The Spiritual Company &nbsp;·&nbsp; *Jan 2026 – Mar 2026 · Remote*
 
 - CI/CD pipelines for 3 microservices, plus Redis caching and database query tuning
 - Domain-grounded chat assistant with multi-turn context and a rate-limited paid endpoint
@@ -60,8 +61,24 @@
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+</p>
+</details>
+
+<details open>
+<summary><b>🤖 AI / ML & Computer Vision</b></summary>
+<br>
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/YOLOv8-00FFFF?style=for-the-badge&logo=yolo&logoColor=black" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/ONNX_Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
 </p>
 </details>
 
@@ -83,6 +100,7 @@
 <p>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
   <img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white" />
   <img src="https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white" />
   <img src="https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white" />
@@ -107,6 +125,8 @@
 <p>
   <img src="https://img.shields.io/badge/AWS_EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white" />
   <img src="https://img.shields.io/badge/AWS_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
@@ -122,6 +142,19 @@
 <tr>
 <td width="50%" valign="top">
 
+### 🚢 [MaritimeGuard](https://github.com/naman-c25/Maritime-Anomaly-Detection) · [Live](https://naman2510-maritimeguard.hf.space/dashboard)
+
+Computer vision and AI system that detects abnormal ships and "dark vessels" (ships with their AIS transponder off).
+
+`PyTorch` `YOLOv8` `ByteTrack` `FastAPI` `React`
+
+- Fine-tuned YOLOv8s vessel detector: 0.70 mAP@50 at ~100 FPS, tracked with ByteTrack
+- LSTM autoencoder flags abnormal ship tracks in AIS data
+- Fuses camera and AIS scores into one alert level; live dashboard on Hugging Face
+
+</td>
+<td width="50%" valign="top">
+
 ### 🔐 [FaceSync](https://github.com/naman-c25/FaceSync) · [Live](https://facesync-production.up.railway.app/)
 
 Face-recognition payment terminal doing 1:N identification, refusing near-ties rather than charging the wrong person.
@@ -133,24 +166,11 @@ Face-recognition payment terminal doing 1:N identification, refusing near-ties r
 - AES-256-GCM encrypted face templates, scrypt-hashed PINs, 385 tests across Python and Node
 
 </td>
-<td width="50%" valign="top">
-
-### 🤝 [CareerSphere](https://github.com/naman-c25/CareerSphere)
-
-LinkedIn-style professional networking platform with feeds, connections, and PDF resume export.
-
-`Next.js` `Express` `MongoDB` `Redux Toolkit`
-
-- 20 REST endpoints over five Mongoose models
-- Feed state managed through three Redux reducers
-- Server-side resume generation with PDFKit
-
-</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🎥 [MeetHub](https://github.com/naman-c25/MeetHub)
+### 🎥 [MeetHub](https://github.com/naman-c25/MeetHub) · [Live](https://meet-hub-2jcd.vercel.app/)
 
 Video conferencing app on native WebRTC, with no SDK and no media server.
 
@@ -185,10 +205,9 @@ Full-stack Airbnb-style house rental listing platform with server-rendered views
 
 ## 🏆 Achievements
 
-- Peak **LeetCode** contest rating of **1510**, and a **2-star CodeChef** rating
+- **Winner** of the **Rumik × AWS Hackathon**, ranked **1st** among **50+** finalist teams
+- Peak **LeetCode** contest rating of **1572**, and a **3-star CodeChef** rating
 - Solved **400+ DSA problems** across LeetCode, GeeksforGeeks, and CodeChef
-- **Finalist** among 50 teams at the **Rumik × AWS Hackathon**
-- Competed in the **TenzorX National AI Hackathon 2026**, hosted by Poonawalla Fincorp
 
 ---
 
